@@ -1,0 +1,70 @@
+:root{
+  --bg:#f5f7fa; --card:#ffffff; --ink:#14202e; --muted:#54657c; --line:#dde4ee;
+  --brand:#0d1b2a; --brand2:#14314f; --accent:#e07b1f; --accent-d:#a95a12; --radius:14px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Segoe UI","Noto Kufi Arabic",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.9}
+a{color:var(--accent-d)}
+a:hover,a:focus{color:#7d4209}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+header.site{background:var(--brand);color:#fff;padding:12px 0}
+header.site .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:20px;letter-spacing:.4px;color:#fff;text-decoration:none}
+.brand b{color:var(--accent)}
+nav.main ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0}
+nav.main a{color:#d7e2f0;font-size:15px;display:inline-block;padding:6px 2px;text-decoration:none}
+nav.main a:hover,nav.main a:focus{color:#fff}
+nav.main a[aria-current="page"]{color:#fff;box-shadow:inset 0 -2px 0 var(--accent)}
+.hero{background:linear-gradient(160deg,#0d1b2a,#1b3a5c 62%,#2a5179);color:#fff;padding:46px 0 40px}
+.hero h1{font-size:33px;line-height:1.35;margin:0 0 12px}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 26px;max-width:46em}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:19px;
+  padding:13px 34px;border-radius:999px;min-height:52px;text-decoration:none;
+  box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.btn:hover,.btn:focus{background:var(--accent-d);color:#fff}
+.btn-note{display:block;font-size:14px;color:#c3d4e6;margin-top:12px}
+main{padding:34px 0 6px}
+section{margin:0 0 32px}
+h2{font-size:24px;line-height:1.45;margin:0 0 12px}
+h3{font-size:18px;margin:22px 0 6px}
+p{margin:0 0 14px}
+ul.plain,ol.plain{margin:0 0 16px;padding-inline-start:22px}
+ul.plain li,ol.plain li{margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.table-wrap{overflow-x:auto;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:16px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:start;vertical-align:top}
+th{background:#eef2f8;font-weight:700;white-space:nowrap}
+.note{background:#fff7ec;border:1px solid #f0d5ae;border-radius:var(--radius);padding:14px 18px;margin:0 0 18px}
+.note p:last-child{margin-bottom:0}
+.steps{counter-reset:s;list-style:none;margin:0 0 16px;padding:0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin:0 0 12px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:4px;width:29px;height:29px;
+  border-radius:50%;background:var(--brand2);color:#fff;font-weight:700;font-size:15px;text-align:center;line-height:29px}
+.cta-box{background:var(--brand);color:#fff;border-radius:var(--radius);padding:24px;text-align:center}
+.cta-box p{color:#dbe6f3}
+.cta-box h2{color:#fff;font-size:21px}
+.more{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.more ul{margin:0;padding-inline-start:20px}
+.more li{margin:0 0 6px}
+footer.site{background:#0b1622;color:#b9c7d8;padding:26px 0 30px;font-size:15px;margin-top:26px}
+footer.site a{color:#ffd9ae}
+footer.site h2{font-size:16px;color:#fff;margin:0 0 8px}
+footer .cols{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:0 0 6px}
+.updated{margin-top:18px;font-size:13px;color:#8ea1b8;border-top:1px solid #1d2c3d;padding-top:14px}
+@media (max-width:540px){
+  body{font-size:16px}
+  .hero{padding:34px 0 30px}
+  .hero h1{font-size:26px}
+  .hero p.lead{font-size:17px}
+  h2{font-size:21px}
+  .btn{font-size:18px;padding:12px 28px}
+}
