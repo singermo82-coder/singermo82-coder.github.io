@@ -68,3 +68,18 @@ footer li{margin:0 0 6px}
   h2{font-size:21px}
   .btn{font-size:18px;padding:12px 28px}
 }
+
+@media print{
+  header.site,nav.main{display:none}
+  body{background:#fff;font-size:12pt}
+  .hero{background:#fff;color:#000;padding:0 0 12pt}
+  .hero p.lead{color:#000}
+  .btn{background:#fff;color:#000;border:1px solid #000;box-shadow:none}
+  .cta-box{background:#fff;color:#000;border:1px solid #000}
+  .cta-box p,.cta-box h2{color:#000}
+  footer.site{background:#fff;color:#000;border-top:1px solid #999;break-inside:avoid}
+  footer.site h2,footer.site a{color:#000}
+  .updated{color:#444}
+  section,.card,.note,.cta-box{break-inside:avoid}
+  h2,h3{break-after:avoid}
+}
